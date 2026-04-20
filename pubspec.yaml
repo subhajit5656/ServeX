@@ -1,0 +1,45 @@
+name: servex
+description: No Students dropsout of hunger.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/profile_pic.jpeg
+    - assets/login_image.jpeg
+    - assets/radar_ngo.jpeg
+    - assets/radar_hospital.jpeg
+    - assets/rahul.jpeg
+    - assets/sakshi.jpeg
+    - assets/harsh.jpeg
+    - assets/logo.jpeg
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.4.0
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/logo.jpeg"
+  adaptive_icon_background: "#000000"
+  adaptive_icon_foreground: "assets/logo.jpeg"
+
+flutter_native_splash:
+  color: "#000000"
+  image: "assets/logo.jpeg"
+  android_12:
+    image: "assets/logo.jpeg"
+    color: "#000000"
